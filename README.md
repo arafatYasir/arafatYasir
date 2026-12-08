@@ -3,7 +3,7 @@
 
 - 🔭 I'm currently working on [PrimeNest](https://github.com/arafatYasir/PrimeNest) and [NextStep](https://github.com/arafatYasir/NextStep)
 - 🌱 I'm currently learning **Next.js**
-- 💬 Ask me about **MERN Stack Development**
+- 💬 Ask me about **Full-Stack Development**
 - 📫 How to reach me: **[iamyasir.arafat01@gmail.com](mailto:iamyasir.arafat01@gmail.com)**
 
 ### Connect with Me
